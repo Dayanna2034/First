@@ -12,6 +12,6 @@ if (isNaN(intento)){
 }
  if(intento === numeroSecreto){
     console.log("Adivinaste el numero");
-    
+    a
 
  }
