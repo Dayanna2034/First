@@ -1,6 +1,17 @@
 const numeroSecreto = Math.floor(Math.ramdom()*100) + 1;
 console.log("Adivina el numero")
 function preguntar(){
-    releaseEvents.question("ingresa tu numero",(respuesta)=>
-    )
+    rl.question("ingresa tu numero",(respuesta)=>)
+        
 }
+const intento = parseInt(respuesta);
+if (isNaN(intento)){
+    console.log("ingresa un numero valido")
+    preguntar();
+    return;
+}
+ if(intento === numeroSecreto){
+    console.log("Adivinaste el numero");
+    
+
+ }
