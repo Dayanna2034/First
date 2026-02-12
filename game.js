@@ -18,5 +18,10 @@ if (isNaN(intento)){
     const diferencia = Math.abs(intento - numeroSecreto);
     if(diferencia <= 5 ){
         console.log("casi, muy caliente");
-    } 
+    } else if (diferencia <= 15){
+        console.log("caliente");
+    } else if (diferencia <= 30){
+        console.log("Frio")
+    }
+    preguntar();
  }
