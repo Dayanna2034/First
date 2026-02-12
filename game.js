@@ -22,6 +22,8 @@ if (isNaN(intento)){
         console.log("caliente");
     } else if (diferencia <= 30){
         console.log("Frio")
-    }
+    }else{
+        console.log("MUY FRIO");
+    } 
     preguntar();
  }
