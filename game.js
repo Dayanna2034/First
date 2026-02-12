@@ -12,6 +12,11 @@ if (isNaN(intento)){
 }
  if(intento === numeroSecreto){
     console.log("Adivinaste el numero");
-    a
+    rl.close();
 
+ } else{
+    const diferencia = Math.abs(intento - numeroSecreto);
+    if(diferencia <= 5 ){
+        console.log("casi, muy caliente");
+    } 
  }
